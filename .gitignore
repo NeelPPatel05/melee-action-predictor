@@ -1,0 +1,6 @@
+replays/
+*.slp
+*.csv
+*.joblib
+__pycache__/
+.venv/
